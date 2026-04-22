@@ -1,0 +1,29 @@
+# Project TODO
+
+- [x] Design a CIA-grade cinematic visual system with dark surfaces, neon accents, glassmorphism panels, dramatic typography, motion, and an animated waveform aesthetic.
+- [x] Build a resilient application information architecture for upload, live monitoring, session history, analysis detail, and dossier export workflows.
+- [x] Add database tables and shared domain models for analysis sessions, uploaded media, transcript turns, speaker profiles, playback highlights, dossier exports, notification settings, and live stream state.
+- [x] Implement multi-format file upload for audio, video, and transcript files with drag-and-drop UX, validation, and S3-backed storage metadata.
+- [x] Implement browser microphone recording and in-progress streaming workflow for real-time transcription and preliminary intent flagging.
+- [x] Integrate Whisper-based speech-to-text transcription with timestamped segments and automatic language detection.
+- [x] Implement speaker diarization and normalization so all speakers are labeled consistently as Speaker A, Speaker B, Speaker C, and so on.
+- [x] Implement transcript normalization, timed turns, segment IDs, and playback-linked report payloads for text, audio, and video analyses.
+- [x] Implement deep per-turn LLM analysis covering deception indicators, emotional state, confidence, aggression, evasion, hidden agenda, and rationale.
+- [x] Implement macro-level conversation intelligence reporting including overall intent summary, power dynamics, trust score, deception moments, behavioral pattern timeline, and recommended follow-up actions.
+- [x] Build interactive dashboard visualizations for emotion timeline, speaker dominance, deception heatmap, sentiment arc, and timeline summaries.
+- [x] Build playback-linked transcript and media experience with click-to-seek, active turn highlighting, speaker summaries, and playback highlights.
+- [x] Build session history so users can name, save, revisit, and review prior analyses with report data and playback intact.
+- [x] Implement structured intelligence dossier export as styled PDF and JSON with speaker profiles, key findings, risk assessment, and recommended follow-up actions.
+- [x] Implement configurable deception and threat thresholds and notify the app owner when a session exceeds the configured limit.
+- [x] Integrate protected owner notification flow with flagged segment summaries for high-risk sessions.
+- [x] Research external skills, patterns, and open-source references that can strengthen the production quality and analysis workflow.
+- [x] Add comprehensive Vitest coverage for parsing, normalization, protected access, exports, and analysis workflows.
+- [x] Validate the application with type checks, tests, and runtime verification before delivery.
+- [x] Replace chunk-based live updates with continuous websocket-style streaming so transcript turns and intent flags appear as the conversation unfolds.
+- [x] Add analyst collaboration features for annotations, bookmarks, and case tags on flagged segments and speaker turns.
+- [x] Build an admin intelligence view for cross-session trend detection, watchlists, recurring speaker risk profiles, and aggregate behavioral analytics.
+- [x] Add role-based analyst assignment controls and audit trails for collaboration artifacts such as annotations and tags.
+- [x] Trigger owner alert rules when watchlist entities reappear during live sessions or newly flagged turns.
+- [x] Build a dedicated session detail route that shows playback, transcript collaboration history, and admin correlation intelligence side-by-side.
+- [x] Fix the broken application flows so the intelligence workspace loads and navigates correctly.
+- [x] Redesign the dashboard and session surfaces with a polished CIA-grade layout and stronger visual hierarchy.
